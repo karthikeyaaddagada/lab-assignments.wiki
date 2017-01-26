@@ -19,3 +19,6 @@ My class diagram contains of signup,user,personal message,group message,profile.
 Milestones 
 
 ![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/Milestones.PNG)
+
+Open Issues
+
