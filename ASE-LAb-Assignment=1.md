@@ -26,3 +26,5 @@ Open Issues
 
 Closed Issues
 
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/closed%20issues.PNG)
+
