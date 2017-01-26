@@ -15,3 +15,7 @@ My class diagram contains of signup,user,personal message,group message,profile.
   c) Milestone 3
 
 ![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/milestone3.PNG)
+ 
+Milestones 
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/Milestones.PNG)
