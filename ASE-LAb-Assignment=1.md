@@ -22,3 +22,7 @@ Milestones
 
 Open Issues
 
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/issues.PNG)
+
+Closed Issues
+
