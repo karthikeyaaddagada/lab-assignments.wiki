@@ -10,4 +10,9 @@ My class diagram contains of signup,user,personal message,group message,profile.
 ![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/Milestone1.PNG)
 
   b) Milestone 2
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Documentation/Milestone2.PNG)
+  
+  c) Milestone 3
+
+
 
