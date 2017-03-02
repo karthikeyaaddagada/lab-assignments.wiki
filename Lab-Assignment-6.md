@@ -1,5 +1,9 @@
 # Lab Assignment 6 
 
+# Wireframes:
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%206/Documentation/Documentation/w1.png)
+
 ## Smart watch App:
 
 Maps application is implemented which will give my current location.It also gives precise location of the user based on GPS location of the phone.When Application is started we can see it does not have access to location.
