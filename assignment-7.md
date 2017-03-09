@@ -22,6 +22,14 @@ register page in emulator
 
 ![register page in emulator](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/fill%20register%20in%20emulator.PNG)
 
+home page in browser
+
+![home page in emulator](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/homepage%20in%20emulator.PNG)
+
+home page in emulator
+
+![home page in emulator](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/homepage%20in%20emulator.PNG)
+
 speech to text in browser
 
 ![speech to text in browser](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/speech%20tot%20text.png)
