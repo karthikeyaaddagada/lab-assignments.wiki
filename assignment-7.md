@@ -45,3 +45,21 @@ emotion analysis in browser
 emotion analysis in emulator
 
 ![emotion analysis in emulator](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/emotion%20analysis%20in%20emulator.PNG)
+
+wireframes:
+
+login in emulator
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/wireframe1.PNG)
+
+login in browser
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/wireframe3.PNG)
+
+register in emulator
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/wireframe2.PNG)
+
+register in browser
+
+![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/assignment%207/documentation/wireframe4.PNG)
