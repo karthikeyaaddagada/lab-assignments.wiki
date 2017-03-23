@@ -19,13 +19,13 @@ Below are the screen shots which describe the above given task:
 
 ![a](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%209/Documentation/signin%20with%20google%20plus.png)
 
-When a user logs into the application, home page also runs on the same server and looks like
-
 
 ![a](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%209/Documentation/sign%20in%20with%20social%20account.png)
 
+Search results for Food:
 
 ![a](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%209/Documentation/search%201.png)
 
+Search results for India:
 
 ![a](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%209/Documentation/search%202.png)
