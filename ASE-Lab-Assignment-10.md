@@ -52,13 +52,7 @@ Delete Employee Details:
 
 Amazon AWS:
 
-![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%2010/documentation/mlab.PNG)
 
-![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%2010/documentation/mlab1.PNG)
-
-![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%2010/documentation/mlab2.PNG)
-
-![](https://github.com/karthikeyaaddagada/lab-assignments/blob/master/Assignment%2010/documentation/mlab3.PNG)
 
 ## Amazon AWS Link for this application
 
